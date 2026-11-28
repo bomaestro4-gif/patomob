@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "patomob",
+  "version": "${version}",
+  "name": "Pato Mob",
+  "description": "Un pato hostil que te golpea a cabezazos y suelta minecoins.",
+  "authors": ["Tú"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.patomob.PatoMob"],
+    "client": ["com.patomob.client.PatoMobClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "mcextremo3": "*"
+  }
+}
