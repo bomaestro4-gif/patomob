@@ -27,7 +27,7 @@ public class DuckEntity extends HostileEntity {
     }
 
     public static DefaultAttributeContainer.Builder createDuckAttributes() {
-        return HostileEntity.createHostileEntityAttributes()
+        return net.minecraft.entity.mob.MobEntity.createMobAttributes()
                 .add(EntityAttributes.GENERIC_MAX_HEALTH, 30.0)
                 .add(EntityAttributes.GENERIC_MOVEMENT_SPEED, 0.28)
                 .add(EntityAttributes.GENERIC_ATTACK_DAMAGE, 5.0)
